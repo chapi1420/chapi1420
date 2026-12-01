@@ -1,115 +1,86 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0EA5E9,50:22C55E,100:F59E0B&text=Hi,%20I'm%20Nahom&fontAlign=50&fontAlignY=38&fontSize=54&fontColor=ffffff&desc=Building%20useful,%20polished,%20human-centered%20software&descAlign=50&descAlignY=58&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0EA5E9,50:22C55E,100:F59E0B&text=Hi,%20I'm%20Nahom&fontAlign=50&fontAlignY=38&fontSize=54&fontColor=ffffff&desc=AI%20%2F%20ML%20engineer%20who%20ships%20full-stack&descAlign=50&descAlignY=58&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2600&pause=700&color=0EA5E9&center=true&vCenter=true&width=780&lines=Full-stack+developer;Problem+solver;UI+craftsperson;Always+learning,+always+shipping)](https://git.io/typing-svg)
-
-
-[![GitHub followers](https://img.shields.io/github/followers/chapi1420?style=for-the-badge&logo=github&label=Followers&color=0ea5e9)](https://github.com/chapi1420?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=chapi1420&style=for-the-badge&color=22c55e&label=Profile+Views)](https://github.com/chapi1420)
-[![Stars](https://img.shields.io/github/stars/chapi1420?style=for-the-badge&logo=github&label=Stars&color=f59e0b)](https://github.com/chapi1420?tab=repositories)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=700&color=0EA5E9&center=true&vCenter=true&width=780&lines=Machine+learning+%E2%86%92+RAG+%E2%86%92+AI+agents;Full-stack+web+and+mobile;CS+student+%40+Addis+Ababa+University;Learning+in+public%2C+one+day+at+a+time)](https://github.com/chapi1420/Learn_it)
 
 </div>
 
----
+## About me
 
-## About Me
+I'm a computer science student at **Addis Ababa University** in Ethiopia. I build AI systems end to end: from data analysis and models to the APIs and apps that put them in front of people.
 
-I am a developer focused on turning ideas into clean, practical, and engaging digital experiences. I enjoy building interfaces that feel smooth, backends that stay reliable, and projects that are easy for other people to understand and extend.
+- 🎓 Trained through **10 Academy's AI Mastery** program: a real-world data or ML project every week, from credit scoring to computer vision
+- 🧪 Interned at **iCog Labs**, working on computer vision with Vision Transformers
+- 🛠️ Currently at **Corvex Digital Solutions**
+- 🗺️ Writing a free, beginner-friendly roadmap from first line of code to AI apps: **[Learn_it](https://github.com/chapi1420/Learn_it)**
 
-- Currently sharpening my full-stack development craft
-- Interested in web apps, mobile experiences, automation, and thoughtful product design
-- I like learning by building real things and improving them until they feel right
-- Open to collaboration on useful tools, creative interfaces, and developer-focused projects
+## Featured projects
 
----
-
-## Tech Toolbox
-
-<div align="center">
-
-![Skills](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,python,java,tailwind,git,github,vscode,figma,firebase,mongodb,postgres&perline=9)
-
-</div>
+| Project | What it is |
+|---|---|
+| **[Learn_it](https://github.com/chapi1420/Learn_it)** | A roadmap from programming basics to AI agents, web and mobile, built in public over 100 days |
+| **[Brent Oil Analysis](https://github.com/chapi1420/Brent_oil)** | 35 years of daily oil prices: change point detection finds 16 regime shifts around the 2008 crisis, the 2014 oil glut and COVID-19. ARIMA and LSTM forecasts, Flask API. |
+| **[Bati Bank Credit Scoring](https://github.com/chapi1420/Bati_Bank)** | Credit risk without a "default" label: RFM-based proxy target, Weight of Evidence features, tuned classifiers and a FastAPI scoring service, on 95,662 transactions |
+| **[Uncertainty Quantification](https://github.com/chapi1420/uncertainty_quantification1)** | How honest is a model's confidence? Compares a CNN, Deep Ensembles, MC Dropout and a Bayesian NN by calibration error, with reliability diagrams. |
+| **[Vision Transformer from scratch](https://github.com/chapi1420/vit-classificaiton)** | ViT built layer by layer in PyTorch (patch embedding, multi-head attention, MLP head). Reaches 80.9% on CIFAR-10 with no pretraining. |
+| **[Mopin](https://github.com/chapi1420/mopin)** | A full-stack, Pinterest-style app: React 19, TanStack Query, Express 5, SQLite, JWT auth, image uploads, boards, follows, light and dark themes |
 
 <details>
-<summary><strong>Explore My Focus Areas</strong></summary>
+<summary><strong>More projects</strong></summary>
 
-| Area | What I Care About |
-| --- | --- |
-| Frontend | Responsive layouts, polished interactions, accessible UI, fast feedback |
-| Backend | Clear APIs, reliable data flow, maintainable architecture |
-| Product | Useful features, thoughtful UX, details that make software feel finished |
-| Learning | Shipping projects, reading code, improving through iteration |
+**Data science and ML (10 Academy)**
+- [Kara Solutions](https://github.com/chapi1420/Kara_Solutions): data warehouse of Ethiopian medical businesses scraped from Telegram, with YOLO object detection and dbt
+- [Adey Innovations](https://github.com/chapi1420/Adey_Inoviation_Inc): fraud detection for e-commerce and bank transactions, with SHAP explanations, an API and a dashboard
+- [Rossmann Sales](https://github.com/chapi1420/Rosmann_Pharmaceuticals): store sales forecasting six weeks ahead with ML and LSTM
+- [TellCo](https://github.com/chapi1420/Tellco): telecom user analytics and a dashboard
+- [AlphaCare Insurance](https://github.com/chapi1420/AlphaCare_Insurance_solutions): insurance risk analytics and A/B hypothesis testing
+- [Nova Financial](https://github.com/chapi1420/Nova_Financial_Solutions): financial news sentiment vs. stock price movements
+- [Auto Insurance Claims](https://github.com/chapi1420/auto-insurance): claim prediction with CatBoost, MLflow and DVC
+- [Graph-Based Session Intelligence](https://github.com/chapi1420/graph-based-session-intelligence): next-step prediction from user sessions with Neo4j
+
+**LLMs and RAG**
+- [RAG on Nutrition](https://github.com/chapi1420/RAG_on_nutrition): a RAG pipeline from scratch over a 1,200-page textbook (in progress)
+- [RAG Course](https://github.com/chapi1420/RAG_course): LangChain, Chroma and IBM watsonx
+
+**Web, mobile and blockchain**
+- [Damota Dental Booking](https://github.com/chapi1420/damotas-interface): a four-step booking flow in Next.js
+- [Catallizo Wallet](https://github.com/chapi1420/catallizo_wallet-v1): a desktop mobile-wallet simulator in Java Swing with SQLite
+- [Voting DApp](https://github.com/chapi1420/hardhat_local_voting_Dapp): Solidity, Hardhat and React
+- [To-Do DApp](https://github.com/chapi1420/DApp_Todo_List): Solidity and Truffle
+
+**Exploring**
+- [Quantum Computing](https://github.com/chapi1420/quantum_computation): Deutsch–Jozsa, teleportation, superdense coding and the CHSH game in Qiskit
+- [MeTTa](https://github.com/chapi1420/metta_learning): the AI reasoning language of OpenCog Hyperon
+- [C++ Data Structures](https://github.com/chapi1420/Cpp): linked lists, stacks, queues, BSTs and sorting
 
 </details>
 
----
-
-## GitHub Snapshot
+## Tech stack
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chapi1420&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&card_width=420" alt="Nahom's GitHub stats" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com?user=chapi1420&theme=tokyonight&hide_border=true&card_width=420" alt="Nahom's GitHub streak" />
-
-<img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chapi1420&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=720" alt="Most used languages" />
+![Skills](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,fastapi,flask,react,nextjs,ts,js,nodejs,tailwind,postgres,docker,kotlin,java,cpp,solidity,git,linux&perline=10)
 
 </div>
-
----
-
-## Featured Work
-
-> Pin your favorite repositories on your GitHub profile, then keep this section as the guided tour.
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Brent Oil</h3>
-      <p align="center">
-        <a href="https://github.com/chapi1420/Brent_oil">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=chapi1420&repo=Brent_oil&theme=tokyonight&hide_border=true" alt="Brent Oil card" />
-        </a>
-      </p>
-      <p align="center">A data-focused project exploring Brent oil market behavior with analysis built for clear insight and presentation.</p>
-    </td>
-    <td width="50%">
-      <h3 align="center">Graph-Based Session Intelligence</h3>
-      <p align="center">
-        <a href="https://github.com/chapi1420/graph-based-session-intelligence">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=chapi1420&repo=graph-based-session-intelligence&theme=tokyonight&hide_border=true" alt="Graph-Based Session Intelligence card" />
-        </a>
-      </p>
-      <p align="center">A graph-powered session intelligence project showing how connected activity can reveal meaningful behavioral patterns.</p>
-    </td>
-  </tr>
-</table>
-
----
 
 ## Activity
 
 <div align="center">
 
-![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=chapi1420&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity)
+<img src="https://github-readme-streak-stats.herokuapp.com?user=chapi1420&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
-
----
 
 ## Connect
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-chapi1420-181717?style=for-the-badge&logo=github)](https://github.com/chapi1420)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nahom%20Temesgen%20Nadew-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nahom-temesgen-nadew-8b504534b)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20site-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://mohan1420profile.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20site-22C55E?style=for-the-badge&logo=netlify&logoColor=white)](https://mohan1420profile.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-nadewnahom8%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nadewnahom8@gmail.com)
 
 </div>
-
----
 
 <div align="center">
 
