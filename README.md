@@ -23,7 +23,7 @@ I'm a computer science student at **Addis Ababa University** in Ethiopia. I buil
 | **[Brent Oil Analysis](https://github.com/chapi1420/Brent_oil)** | 35 years of daily oil prices: change point detection finds 16 regime shifts around the 2008 crisis, the 2014 oil glut and COVID-19. ARIMA and LSTM forecasts, Flask API. |
 | **[Bati Bank Credit Scoring](https://github.com/chapi1420/Bati_Bank)** | Credit risk without a "default" label: RFM-based proxy target, Weight of Evidence features, tuned classifiers and a FastAPI scoring service, on 95,662 transactions |
 | **[Uncertainty Quantification](https://github.com/chapi1420/uncertainty_quantification1)** | How honest is a model's confidence? Compares a CNN, Deep Ensembles, MC Dropout and a Bayesian NN by calibration error, with reliability diagrams. |
-| **[Vision Transformer from scratch](https://github.com/chapi1420/vit-classificaiton)** | ViT built layer by layer in PyTorch (patch embedding, multi-head attention, MLP head). Reaches 80.9% on CIFAR-10 with no pretraining. |
+| **[Vision Transformer from scratch](https://github.com/chapi1420/vit-classification)** | ViT built layer by layer in PyTorch (patch embedding, multi-head attention, MLP head). Reaches 80.9% on CIFAR-10 with no pretraining. |
 | **[Mopin](https://github.com/chapi1420/mopin)** | A full-stack, Pinterest-style app: React 19, TanStack Query, Express 5, SQLite, JWT auth, image uploads, boards, follows, light and dark themes |
 
 <details>
@@ -31,7 +31,7 @@ I'm a computer science student at **Addis Ababa University** in Ethiopia. I buil
 
 **Data science and ML (10 Academy)**
 - [Kara Solutions](https://github.com/chapi1420/Kara_Solutions): data warehouse of Ethiopian medical businesses scraped from Telegram, with YOLO object detection and dbt
-- [Adey Innovations](https://github.com/chapi1420/Adey_Inoviation_Inc): fraud detection for e-commerce and bank transactions, with SHAP explanations, an API and a dashboard
+- [Adey Innovations](https://github.com/chapi1420/Adey_Innovations_Inc): fraud detection for e-commerce and bank transactions, with SHAP explanations, an API and a dashboard
 - [Rossmann Sales](https://github.com/chapi1420/Rosmann_Pharmaceuticals): store sales forecasting six weeks ahead with ML and LSTM
 - [TellCo](https://github.com/chapi1420/Tellco): telecom user analytics and a dashboard
 - [AlphaCare Insurance](https://github.com/chapi1420/AlphaCare_Insurance_solutions): insurance risk analytics and A/B hypothesis testing
