@@ -29,6 +29,9 @@ I'm a computer science student at **Addis Ababa University** in Ethiopia. I buil
 <details>
 <summary><strong>More projects</strong></summary>
 
+**Data science and ML**
+- [Titanic Survival](https://github.com/chapi1420/Survive_titanic): end-to-end ML with leak-free features, an honest model comparison (83.6% test accuracy), a FastAPI service, 26 tests and CI
+
 **Data science and ML (10 Academy)**
 - [Kara Solutions](https://github.com/chapi1420/Kara_Solutions): data warehouse of Ethiopian medical businesses scraped from Telegram, with YOLO object detection and dbt
 - [Adey Innovations](https://github.com/chapi1420/Adey_Innovations_Inc): fraud detection for e-commerce and bank transactions, with SHAP explanations, an API and a dashboard
