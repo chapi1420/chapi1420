@@ -30,7 +30,7 @@ I'm a computer science student at **Addis Ababa University** in Ethiopia. I buil
 <summary><strong>More projects</strong></summary>
 
 **Data science and ML**
-- [Catallizo Predictions](https://github.com/chapi1420/Catallizo_predictions): stock BUY/SELL/HOLD signals with walk-forward testing, an honest backtest and a custom dashboard
+- [Catallizo Predictions](https://github.com/chapi1420/Catallizo_predictions): stock BUY/SELL/HOLD signals with walk-forward testing and an honest backtest, in an exchange-style trading terminal
 - [Titanic Survival](https://github.com/chapi1420/Survive_titanic): end-to-end ML with leak-free features, an honest model comparison (83.6% test accuracy), a FastAPI service, 26 tests and CI
 
 **Data science and ML (10 Academy)**
