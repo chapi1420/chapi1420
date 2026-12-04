@@ -24,6 +24,7 @@ I'm a computer science student at **Addis Ababa University** in Ethiopia. I buil
 | **[Bati Bank Credit Scoring](https://github.com/chapi1420/Bati_Bank)** | Credit risk without a "default" label: RFM-based proxy target, Weight of Evidence features, tuned classifiers and a FastAPI scoring service, on 95,662 transactions |
 | **[Uncertainty Quantification](https://github.com/chapi1420/uncertainty_quantification1)** | How honest is a model's confidence? Compares a CNN, Deep Ensembles, MC Dropout and a Bayesian NN by calibration error, with reliability diagrams. |
 | **[Vision Transformer from scratch](https://github.com/chapi1420/vit-classification)** | ViT built layer by layer in PyTorch (patch embedding, multi-head attention, MLP head). Reaches 80.9% on CIFAR-10 with no pretraining. |
+| **[LastBite](https://github.com/chapi1420/lastbite)** · [live demo](https://chapi1420.github.io/lastbite/) | Food rescue for Addis Ababa grocers: expiry tracking, Telegram alerts and automatic markdowns for owners, and a deals map for shoppers. FastAPI, SQLite, Leaflet, 49 tests |
 | **[Mopin](https://github.com/chapi1420/mopin)** | A full-stack, Pinterest-style app: React 19, TanStack Query, Express 5, SQLite, JWT auth, image uploads, boards, follows, light and dark themes |
 
 <details>
